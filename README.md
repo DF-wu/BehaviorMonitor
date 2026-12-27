@@ -185,7 +185,7 @@ npm run deploy       # 部署到 GitHub Pages
 
 ## 📄 授權
 
-MIT License - 詳見 [LICENSE](LICENSE) 文件
+[MITNC-1.1](LICENSE)（MIT + No Capture，source-available，並非 OSI 開源授權）
 
 ---
 
